@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 
 const navLinks = [
   { label: "VÁHY", href: "/katalog" },
-  { label: "POKLADNY", href: "/pokladny" },
+  { label: "POKLADNY", href: "/katalog?cat=L" },
   { label: "SERVIS", href: "/servis" },
   { label: "KONTAKT", href: "/kontakt" },
 ];
